@@ -1,0 +1,95 @@
+<svg width="1200" height="310" viewBox="0 0 1200 310" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Carlos Mauricio Navarrete Magaña — Junior Full-Stack Developer">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 40) rotate(25) scale(460 220)">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1040 270) rotate(180) scale(380 200)">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="48" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.6"/>
+    </linearGradient>
+    <style>
+      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; transform-origin: 68px 57px; }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      .title { font: 700 32px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; }
+      .role { font: 600 15.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #60a5fa; }
+      .sub { font: 400 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #94a3b8; }
+      .pillText { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #86efac; }
+      .code { font: 500 13px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .tabText { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3b8; }
+      .tag { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#bgDark)" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#glowBlue)"/>
+  <rect x="1" y="1" width="1198" height="308" rx="18" fill="url(#glowCyan)"/>
+
+  <!-- Subtle grid dots -->
+  <g fill="#334155" opacity="0.35">
+    <circle cx="48" cy="285" r="1.5"/><circle cx="72" cy="285" r="1.5"/><circle cx="96" cy="285" r="1.5"/>
+    <circle cx="120" cy="285" r="1.5"/><circle cx="144" cy="285" r="1.5"/><circle cx="168" cy="285" r="1.5"/>
+  </g>
+
+  <!-- Availability pill -->
+  <rect x="48" y="40" width="406" height="34" rx="17" fill="#052e16" stroke="#166534" stroke-width="1"/>
+  <circle cx="68" cy="57" r="6" fill="#22c55e" class="pulse"/>
+  <circle cx="68" cy="57" r="4" fill="#4ade80"/>
+  <text x="84" y="61.5" class="pillText">Disponible para trabajo remoto · Open to Remote Work</text>
+
+  <!-- Name & Role -->
+  <text x="48" y="122" class="title">Carlos Mauricio Navarrete Magaña</text>
+  <text x="48" y="154" class="role">Junior Full-Stack Developer · React · TypeScript · Node.js · Express · MongoDB</text>
+  <rect x="48" y="172" width="540" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+  <text x="48" y="206" class="sub">Ingeniero en Sistemas Computacionales · Egresado de TripleTen</text>
+  <text x="48" y="230" class="sub">Uruapan, Michoacán, México (UTC-6) · Español / English</text>
+
+  <!-- Quick highlight chips -->
+  <g transform="translate(48, 248)">
+    <rect x="0" y="0" width="134" height="28" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="14" y="18" class="tag">Full-Stack MERN</text>
+
+    <rect x="144" y="0" width="128" height="28" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="158" y="18" class="tag">REST APIs &amp; JWT</text>
+
+    <rect x="282" y="0" width="140" height="28" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="296" y="18" class="tag">Responsive UI</text>
+
+    <rect x="432" y="0" width="132" height="28" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="446" y="18" class="tag">Vercel &amp; GitHub</text>
+  </g>
+
+  <!-- Right-side Code Card -->
+  <g transform="translate(700, 36)">
+    <rect x="0" y="0" width="456" height="238" rx="14" fill="#0b1220" stroke="#263348" stroke-width="1.2"/>
+    <rect x="0" y="0" width="456" height="36" rx="14" fill="#131c2e"/>
+    <rect x="0" y="22" width="456" height="14" fill="#131c2e"/>
+    <line x1="0" y1="36" x2="456" y2="36" stroke="#263348" stroke-width="1"/>
+    <circle cx="20" cy="18" r="5" fill="#ef4444" opacity="0.85"/>
+    <circle cx="38" cy="18" r="5" fill="#f59e0b" opacity="0.85"/>
+    <circle cx="56" cy="18" r="5" fill="#22c55e" opacity="0.85"/>
+    <text x="80" y="22" class="tabText">profile.ts — KAMUIXTREME</text>
+
+    <text x="22" y="66" class="code"><tspan fill="#c084fc">const</tspan> <tspan fill="#93c5fd">carlos</tspan> <tspan fill="#e2e8f0">=</tspan> <tspan fill="#fbbf24">{</tspan></text>
+    <text x="38" y="92" class="code"><tspan fill="#7dd3fc">roles</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">["Full-Stack", "Front-End", "Back-End"]</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="118" class="code"><tspan fill="#7dd3fc">frontend</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">["React", "TypeScript", "Vite"]</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="144" class="code"><tspan fill="#7dd3fc">backend</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">["Node.js", "Express", "MongoDB"]</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="170" class="code"><tspan fill="#7dd3fc">capstone</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#fde68a">"ChemExplorer (PubChem + JWT)"</tspan><tspan fill="#94a3b8">,</tspan></text>
+    <text x="38" y="196" class="code"><tspan fill="#7dd3fc">remote</tspan><tspan fill="#94a3b8">:</tspan> <tspan fill="#4ade80">true</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#64748b">// UTC-6 · Mexico</tspan></text>
+    <text x="22" y="220" class="code"><tspan fill="#fbbf24">}</tspan><tspan fill="#94a3b8">;</tspan></text>
+  </g>
+</svg>
