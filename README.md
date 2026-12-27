@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <a href="https://chem-explorer-three.vercel.app"><img alt="Demo ChemExplorer" src="https://img.shields.io/badge/Demo_destacada-ChemExplorer-2563eb?style=for-the-badge&logo=vercel&logoColor=white"></a>
-  <a href="mailto:kamuixtreme@gmail.com"><img alt="Enviar correo" src="https://img.shields.io/badge/Correo-kamuixtreme%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/KAMUIXTREME?tab=repositories"><img alt="Repositorios" src="https://img.shields.io/badge/Repositorios-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://chem-explorer-three.vercel.app"><img alt="Demo ChemExplorer" src="assets/badges/demo-destacada-chemexplorer.svg"></a>
+  <a href="mailto:kamuixtreme@gmail.com"><img alt="Enviar correo" src="assets/badges/correo.svg"></a>
+  <a href="https://github.com/KAMUIXTREME?tab=repositories"><img alt="Repositorios" src="assets/badges/repositorios.svg"></a>
 </p>
 
 ---
@@ -154,7 +154,7 @@ Además cuento con experiencia docente, lo que se refleja en cómo trabajo: comu
 | --- | --- | --- | --- |
 | [**Around · React + TS**](https://github.com/KAMUIXTREME/web_project_around_react) | Migración a React y TypeScript de la galería interactiva conectada a API REST. | React, TypeScript, Vite | [Código](https://github.com/KAMUIXTREME/web_project_around_react) |
 | [**Around · Express API**](https://github.com/KAMUIXTREME/web_project_around_express) | Back-end REST con modelos Mongoose, controladores y manejo centralizado de errores. | Node.js, Express, MongoDB | [Código](https://github.com/KAMUIXTREME/web_project_around_express) |
-| [**Portafolio web**](https://github.com/KAMUIXTREME/web_project_potrfolio_es-main) | Sitio estático responsive construido con HTML5 y CSS3. | HTML5, CSS3 | [Demo](https://kamuixtreme.github.io/web_project_potrfolio_es-main/) · [Código](https://github.com/KAMUIXTREME/web_project_potrfolio_es-main) |
+| [**Portafolio web**](https://github.com/KAMUIXTREME/web_project_portfolio_es-main) | Sitio estático responsive construido con HTML5 y CSS3. | HTML5, CSS3 | [Demo](https://kamuixtreme.github.io/web_project_portfolio_es-main/) · [Código](https://github.com/KAMUIXTREME/web_project_portfolio_es-main) |
 | [**Control de gastos**](https://github.com/KAMUIXTREME/web_project_expenses_es) | Aplicación en JavaScript para registrar y visualizar gastos. | HTML5, CSS3, JavaScript | [Código](https://github.com/KAMUIXTREME/web_project_expenses_es) |
 | [**Triple Espresso**](https://github.com/KAMUIXTREME/web_project_coffeeshop_es) | Maquetación web responsive a partir de diseño en Figma con metodología BEM. | HTML5, CSS3, BEM | [Código](https://github.com/KAMUIXTREME/web_project_coffeeshop_es) |
 
@@ -193,7 +193,7 @@ Además cuento con experiencia docente, lo que se refleja en cómo trabajo: comu
 | --- | --- |
 | **Front-End** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
 | **Back-End y Datos** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
-| **Herramientas y Despliegue** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| **Herramientas y Despliegue** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![ESLint](assets/badges/eslint.svg) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 <details>
   <summary><strong>🎓 Formación y enfoque actual</strong></summary>
@@ -214,9 +214,9 @@ Además cuento con experiencia docente, lo que se refleja en cómo trabajo: comu
 Disponible para colaborar en proyectos y vacantes **remotas** (zona horaria **UTC-6 · México**).
 
 <p>
-  <a href="mailto:kamuixtreme@gmail.com"><img alt="Correo electrónico" src="https://img.shields.io/badge/Escribir_por_correo-kamuixtreme%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/KAMUIXTREME"><img alt="Perfil de GitHub" src="https://img.shields.io/badge/GitHub-KAMUIXTREME-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://chem-explorer-three.vercel.app"><img alt="ChemExplorer Demo" src="https://img.shields.io/badge/Probar_ChemExplorer-Demo_en_vivo-2563eb?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="mailto:kamuixtreme@gmail.com"><img alt="Correo electrónico" src="assets/badges/escribir-por-correo.svg"></a>
+  <a href="https://github.com/KAMUIXTREME"><img alt="Perfil de GitHub" src="assets/badges/github-kamuixtreme.svg"></a>
+  <a href="https://chem-explorer-three.vercel.app"><img alt="ChemExplorer Demo" src="assets/badges/probar-chemexplorer.svg"></a>
 </p>
 
 ---
@@ -361,7 +361,7 @@ I also bring teaching experience, which shapes how I collaborate: clear communic
 | --- | --- | --- | --- |
 | [**Around · React + TS**](https://github.com/KAMUIXTREME/web_project_around_react) | React and TypeScript migration of the interactive photo gallery connected to a REST API. | React, TypeScript, Vite | [Source](https://github.com/KAMUIXTREME/web_project_around_react) |
 | [**Around · Express API**](https://github.com/KAMUIXTREME/web_project_around_express) | REST back-end with Mongoose models, controllers, and centralized error handling. | Node.js, Express, MongoDB | [Source](https://github.com/KAMUIXTREME/web_project_around_express) |
-| [**Web Portfolio**](https://github.com/KAMUIXTREME/web_project_potrfolio_es-main) | Responsive static portfolio site built with HTML5 and CSS3. | HTML5, CSS3 | [Demo](https://kamuixtreme.github.io/web_project_potrfolio_es-main/) · [Source](https://github.com/KAMUIXTREME/web_project_potrfolio_es-main) |
+| [**Web Portfolio**](https://github.com/KAMUIXTREME/web_project_portfolio_es-main) | Responsive static portfolio site built with HTML5 and CSS3. | HTML5, CSS3 | [Demo](https://kamuixtreme.github.io/web_project_portfolio_es-main/) · [Source](https://github.com/KAMUIXTREME/web_project_portfolio_es-main) |
 | [**Expense Tracker**](https://github.com/KAMUIXTREME/web_project_expenses_es) | JavaScript application for recording and viewing expenses. | HTML5, CSS3, JavaScript | [Source](https://github.com/KAMUIXTREME/web_project_expenses_es) |
 | [**Triple Espresso**](https://github.com/KAMUIXTREME/web_project_coffeeshop_es) | Responsive landing page built from a Figma specification using BEM methodology. | HTML5, CSS3, BEM | [Source](https://github.com/KAMUIXTREME/web_project_coffeeshop_es) |
 
@@ -400,7 +400,7 @@ I also bring teaching experience, which shapes how I collaborate: clear communic
 | --- | --- |
 | **Front-End** | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
 | **Back-End &amp; Data** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) |
-| **Tools &amp; Deployment** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| **Tools &amp; Deployment** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![ESLint](assets/badges/eslint.svg) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
 
 <details>
   <summary><strong>🎓 Background &amp; current focus</strong></summary>
@@ -421,9 +421,9 @@ I also bring teaching experience, which shapes how I collaborate: clear communic
 Open to **remote** roles and project collaborations (**UTC-6 · Mexico**).
 
 <p>
-  <a href="mailto:kamuixtreme@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email_me-kamuixtreme%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/KAMUIXTREME"><img alt="GitHub Profile" src="https://img.shields.io/badge/GitHub-KAMUIXTREME-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://chem-explorer-three.vercel.app"><img alt="ChemExplorer Demo" src="https://img.shields.io/badge/Try_ChemExplorer-Live_Demo-2563eb?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="mailto:kamuixtreme@gmail.com"><img alt="Email" src="assets/badges/email-me.svg"></a>
+  <a href="https://github.com/KAMUIXTREME"><img alt="GitHub Profile" src="assets/badges/github-kamuixtreme.svg"></a>
+  <a href="https://chem-explorer-three.vercel.app"><img alt="ChemExplorer Demo" src="assets/badges/try-chemexplorer.svg"></a>
 </p>
 
 ---
